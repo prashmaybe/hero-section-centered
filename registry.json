@@ -1,0 +1,50 @@
+{
+  "slug": "hero-section-centered",
+  "name": "hero-section-centered",
+  "title": "Hero Section (MetricFlow)",
+  "version": "1.0.0",
+  "minBoodooVersion": "1.0.0",
+  "maxBoodooVersion": "1.4.7",
+  "description": "SaaS analytics hero section with navbar, announcement pill badge, dual CTAs, and layered KPI dashboard cards built with Boodoo components.",
+  "layer": "organism",
+  "platforms": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "stacks": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "dependencies": {},
+  "preview": "preview/index.html",
+  "repoUrl": "https://github.com/prashmaybe/hero-section-centered",
+  "repository": "https://github.com/prashmaybe/hero-section-centered",
+  "files": [
+    "html/hero-section-centered.css",
+    "html/hero-section-centered.html",
+    "js/hero-section-centered.js",
+    "react/HeroSectionCentered.tsx",
+    "vue/HeroSectionCentered.vue",
+    "react-native/HeroSectionCentered.tsx",
+    "preview/index.html"
+  ],
+  "variants": {
+    "default": {
+      "description": "MetricFlow analytics hero with navbar, announcement pill, CTAs, and floating KPI cards",
+      "files": [
+        "html/hero-section-centered.css",
+        "html/hero-section-centered.html",
+        "js/hero-section-centered.js",
+        "react/HeroSectionCentered.tsx",
+        "vue/HeroSectionCentered.vue",
+        "react-native/HeroSectionCentered.tsx"
+      ]
+    }
+  }
+}
