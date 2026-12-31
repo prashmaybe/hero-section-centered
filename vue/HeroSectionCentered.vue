@@ -13,8 +13,8 @@ const faqOpen = ref(false);
 
 <template>
   <section class="boodoo-hero" aria-label="MetricFlow hero section">
-    <header class="container py-1">
-      <nav class="navbar navbar-expand-lg p-0" aria-label="Primary navigation">
+    <header class="container">
+      <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
         <div class="d-flex align-items-center justify-content-between w-100">
           <a href="#top" class="navbar-brand text-decoration-none fs-xl fw-bold text-body m-0">
             <span>Metric</span><span class="text-primary">Flow</span>

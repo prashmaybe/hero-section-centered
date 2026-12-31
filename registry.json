@@ -2,7 +2,7 @@
   "slug": "hero-section-centered",
   "name": "hero-section-centered",
   "title": "Hero Section (MetricFlow)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minBoodooVersion": "1.0.0",
   "maxBoodooVersion": "1.4.7",
   "description": "SaaS analytics hero section with navbar, announcement pill badge, dual CTAs, and layered KPI dashboard cards built with Boodoo components.",

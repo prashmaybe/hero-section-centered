@@ -17,8 +17,8 @@ export function HeroSectionCentered({
 
   return (
     <section className={`boodoo-hero ${className}`.trim()} aria-label="MetricFlow hero section">
-      <header className="container py-1">
-        <nav className="navbar navbar-expand-lg p-0" aria-label="Primary navigation">
+      <header className="container">
+        <nav className="navbar navbar-expand-lg" aria-label="Primary navigation">
           <div className="d-flex align-items-center justify-content-between w-100">
             <a href="#top" className="navbar-brand text-decoration-none fs-xl fw-bold text-body m-0">
               <span>Metric</span><span className="text-primary">Flow</span>
